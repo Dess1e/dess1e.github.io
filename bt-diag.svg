@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" width="800" height="590" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"><title>How sound gets from a browser to AirPods, before knowing the cause</title><defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7d858f"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#e5484d"/></marker></defs><path d="M150 80V147" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M150 230V297" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M150 393V497" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M273 535H497" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M270 324H497" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M500 366H273" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M270 45H624Q640 45 640 61V297" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="30.0" y="10" width="240" height="70" rx="16" fill="#1d4f7c" stroke="#4a90c8" stroke-width="2"/>
+<text x="150" y="52.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Firefox / Safari</text>
+<rect x="30.0" y="150" width="240" height="80" rx="16" fill="#27348b" stroke="#6072e0" stroke-width="2"/>
+<text x="150" y="184.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">coreaudiod</text>
+<text x="150" y="209.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">plays the audio</text>
+<rect x="30.0" y="300" width="240" height="90" rx="16" fill="#27348b" stroke="#6072e0" stroke-width="2"/>
+<text x="150" y="339.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">bluetoothd</text>
+<text x="150" y="364.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">runs the radio</text>
+<rect x="500.0" y="300" width="280" height="90" rx="16" fill="#9a4a06" stroke="#e88a2e" stroke-width="2"/>
+<text x="640" y="339.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">audioaccessoryd</text>
+<text x="640" y="364.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">decides when to connect</text>
+<rect x="30.0" y="500" width="240" height="70" rx="16" fill="#0f6146" stroke="#35b487" stroke-width="2"/>
+<text x="150" y="542.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">AirPods</text>
+<rect x="500.0" y="500" width="280" height="70" rx="16" fill="#1d4f7c" stroke="#4a90c8" stroke-width="2"/>
+<text x="640" y="542.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">iPhone</text>
+<rect x="118.25" y="97.0" width="63.5" height="30" rx="15" fill="#3a4048"/><text x="150" y="117.0" font-size="15" fill="#fff" text-anchor="middle">sound</text>
+<rect x="118.25" y="247.0" width="63.5" height="30" rx="15" fill="#3a4048"/><text x="150" y="267.0" font-size="15" fill="#fff" text-anchor="middle">sound</text>
+<rect x="325.6" y="309" width="118.80000000000001" height="30" rx="15" fill="#3a4048"/><text x="385" y="329" font-size="15" fill="#fff" text-anchor="middle">AirPods seen</text>
+<rect x="345.35" y="351" width="79.30000000000001" height="30" rx="15" fill="#3a4048"/><text x="385" y="371" font-size="15" fill="#fff" text-anchor="middle">connect</text>
+<rect x="549.0" y="155" width="182.0" height="30" rx="15" fill="#3a4048"/><text x="640" y="175" font-size="15" fill="#fff" text-anchor="middle">something is playing</text></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 650" width="860" height="650" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif"><title>The full picture: login records make sharingd report a low activity level, so audioaccessoryd rarely checks</title><defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7d858f"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#e5484d"/></marker></defs><path d="M150 80V177" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M150 260V347" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M150 443V557" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M273 595H497" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M270 374H497" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M500 416H273" fill="none" stroke="#7d858f" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M570 80V177" fill="none" stroke="#e5484d" stroke-width="2.5" marker-end="url(#r)"/>
+<path d="M745 80V177" fill="none" stroke="#7d858f" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#g)"/>
+<path d="M690 260V347" fill="none" stroke="#e5484d" stroke-width="2.5" marker-end="url(#r)"/>
+<path d="M270 45H369Q385 45 385 61V287Q385 303 401 303H529Q545 303 545 319V347" fill="none" stroke="#7d858f" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#g)"/>
+<rect x="30.0" y="10" width="240" height="70" rx="16" fill="#1d4f7c" stroke="#4a90c8" stroke-width="2"/>
+<text x="150" y="52.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Firefox / Safari</text>
+<rect x="30.0" y="180" width="240" height="80" rx="16" fill="#27348b" stroke="#6072e0" stroke-width="2"/>
+<text x="150" y="214.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">coreaudiod</text>
+<text x="150" y="239.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">plays the audio</text>
+<rect x="30.0" y="350" width="240" height="90" rx="16" fill="#27348b" stroke="#6072e0" stroke-width="2"/>
+<text x="150" y="389.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">bluetoothd</text>
+<text x="150" y="414.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">runs the radio</text>
+<rect x="500.0" y="350" width="280" height="90" rx="16" fill="#9a4a06" stroke="#e88a2e" stroke-width="2"/>
+<text x="640" y="389.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">audioaccessoryd</text>
+<text x="640" y="414.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">decides when to connect</text>
+<rect x="30.0" y="560" width="240" height="70" rx="16" fill="#0f6146" stroke="#35b487" stroke-width="2"/>
+<text x="150" y="602.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">AirPods</text>
+<rect x="500.0" y="560" width="280" height="70" rx="16" fill="#1d4f7c" stroke="#4a90c8" stroke-width="2"/>
+<text x="640" y="602.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">iPhone</text>
+<rect x="420.0" y="10" width="190" height="70" rx="16" fill="#9c1f27" stroke="#f0666b" stroke-width="2"/>
+<text x="515" y="39.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">Login records</text>
+<text x="515" y="64.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">who is logged in</text>
+<rect x="640.0" y="10" width="210" height="70" rx="16" fill="#4a4f57" stroke="#8b929c" stroke-width="2"/>
+<text x="745" y="39.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">You</text>
+<text x="745" y="64.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">input, screen, calls</text>
+<rect x="500.0" y="180" width="280" height="80" rx="16" fill="#9c1f27" stroke="#f0666b" stroke-width="2"/>
+<text x="640" y="214.0" font-size="19" font-weight="700" fill="#fff" text-anchor="middle">sharingd</text>
+<text x="640" y="239.0" font-size="15.5" font-weight="400" fill="#fff" text-anchor="middle">decides how active you are</text>
+<rect x="118.25" y="112.0" width="63.5" height="30" rx="15" fill="#3a4048"/><text x="150" y="132.0" font-size="15" fill="#fff" text-anchor="middle">sound</text>
+<rect x="118.25" y="287.0" width="63.5" height="30" rx="15" fill="#3a4048"/><text x="150" y="307.0" font-size="15" fill="#fff" text-anchor="middle">sound</text>
+<rect x="325.6" y="359" width="118.80000000000001" height="30" rx="15" fill="#3a4048"/><text x="385" y="379" font-size="15" fill="#fff" text-anchor="middle">AirPods seen</text>
+<rect x="345.35" y="401" width="79.30000000000001" height="30" rx="15" fill="#3a4048"/><text x="385" y="421" font-size="15" fill="#fff" text-anchor="middle">connect</text>
+<rect x="530.35" y="113" width="79.30000000000001" height="30" rx="15" fill="#9c1f27"/><text x="570" y="133" font-size="15" fill="#fff" text-anchor="middle">2 users</text>
+<rect x="705.35" y="113" width="79.30000000000001" height="30" rx="15" fill="#3a4048"/><text x="745" y="133" font-size="15" fill="#fff" text-anchor="middle">ignored</text>
+<rect x="618.75" y="288" width="142.5" height="30" rx="15" fill="#9c1f27"/><text x="690" y="308" font-size="15" fill="#fff" text-anchor="middle">level: always 1</text>
+<rect x="321.65" y="205" width="126.7" height="30" rx="15" fill="#3a4048"/><text x="385" y="225" font-size="15" fill="#fff" text-anchor="middle">music started</text></svg>

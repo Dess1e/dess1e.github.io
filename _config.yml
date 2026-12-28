@@ -1,0 +1,2 @@
+title: dess1e
+exclude: [doc, package.json, package-lock.json, LICENSE.txt]
